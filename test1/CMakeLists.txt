@@ -41,7 +41,7 @@ pico_set_program_name(test1 "test1")
 pico_set_program_version(test1 "0.1")
 
 # Modify the below lines to enable/disable output over UART/USB
-pico_enable_stdio_uart(test1 0)
+pico_enable_stdio_uart(test1 1)
 pico_enable_stdio_usb(test1 0)
 
 # Add the standard library to the build
