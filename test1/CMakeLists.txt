@@ -46,7 +46,7 @@ pico_enable_stdio_usb(test1 0)
 
 # Add the standard library to the build
 target_link_libraries(test1
-        pico_stdlib)
+        pico_stdlib tinyusb_device tinyusb_board)
 
 # Add the standard include files to the build
 target_include_directories(test1 PRIVATE

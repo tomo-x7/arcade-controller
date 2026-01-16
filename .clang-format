@@ -1,1 +1,4 @@
 BasedOnStyle: Chromium
+ColumnLimit:     140
+UseTab: Always
+TabWidth: 2
